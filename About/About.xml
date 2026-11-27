@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>No Max Bills: Redux - 1.7 Fix (Continued)</name>
+  <author>WorldLeader</author>
+  <packageId>worldleader.nomaxbillsredux</packageId>
+  <url>https://github.com/fuzser/No-Max-Bills-Redux-1.7-Fix</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>Removes RimWorld's limit of fifteen bills per workbench.
+
+This continued edition is rebuilt for RimWorld 1.7 and fixes the startup Harmony error reported in the original mod's Steam comments when Better Workbench Management / ImprovedWorkbenches is not active.
+
+Requires Harmony. Enable only one No Max Bills edition at a time.
+
+移除 RimWorld 工作台最多只能设置 15 条账单的限制。
+
+本续作版已针对 RimWorld 1.7 重新编译，并修复原模组 Steam 评论中报告的问题：未启用 Better Workbench Management / ImprovedWorkbenches 时，不再因兼容补丁找不到目标方法而产生 Harmony 启动报错。
+
+需要 Harmony。请勿与原版或其他 No Max Bills 版本同时启用。
+
+Based on No Max Bills: Redux by Just Harry, itself a recreation of KiameV's No Max Bills. Original source: https://github.com/just-harry/no-max-bills-redux-for-rimworld
+  </description>
+</ModMetaData>

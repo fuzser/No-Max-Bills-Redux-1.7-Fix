@@ -1,0 +1,20 @@
+# Local upstream copy retained for comparison only
+/1.6/
+
+# Build intermediates and local IDE state
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+
+# Workshop publishing identity must never be copied into this fork
+PublishedFileId.txt
+**/PublishedFileId.txt
+
+# Logs and local toolchains
+*.log
+/.dotnet/
+/.tools/
