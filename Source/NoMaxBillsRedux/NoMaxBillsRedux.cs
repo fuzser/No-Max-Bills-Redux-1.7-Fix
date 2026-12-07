@@ -48,6 +48,20 @@ namespace NoMaxBillsRedux
         }
     }
 
+    [HarmonyPatch(typeof(Recipe_ExtractHemogen), "PawnHasEnoughBloodForExtraction")]
+    public static class RaiseHemogenExtractionBloodLossLimit
+    {
+        private const float MaximumBloodLossBeforeExtraction = 0.55f;
+
+        [HarmonyPrefix]
+        public static bool UseRaisedBloodLossLimit(Pawn pawn, ref bool __result)
+        {
+            Hediff? bloodLoss = pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss);
+            __result = bloodLoss == null || bloodLoss.Severity < MaximumBloodLossBeforeExtraction;
+            return false;
+        }
+    }
+
     // ImprovedWorkbenches is optional. This class intentionally has no HarmonyPatch
     // attribute: PatchAll must not try to process a patch with no target method.
     public static class RaiseBillCountLimitForImprovedWorkbenches

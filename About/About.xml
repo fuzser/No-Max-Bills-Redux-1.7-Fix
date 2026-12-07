@@ -7,7 +7,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.2.0</modVersion>
+  <modVersion>1.2.1</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -23,11 +23,15 @@
 
 This continued edition is rebuilt for RimWorld 1.7 and fixes the startup Harmony error reported in the original mod's Steam comments when Better Workbench Management / ImprovedWorkbenches is not active.
 
+Hemogen extraction is allowed while Blood Loss severity is below 0.55. Each extraction still adds 0.45 severity, so repeated extraction or ongoing bleeding can remain dangerous.
+
 Requires Harmony. Enable only one No Max Bills edition at a time.
 
 移除 RimWorld 工作台最多只能设置 15 条账单的限制。
 
 本续作版已针对 RimWorld 1.7 重新编译，并修复原模组 Steam 评论中报告的问题：未启用 Better Workbench Management / ImprovedWorkbenches 时，不再因兼容补丁找不到目标方法而产生 Harmony 启动报错。
+
+失血严重度低于 0.55 时允许提取血原质。每次提取仍会增加 0.45 失血严重度，因此连续提取或持续出血仍可能造成危险。
 
 需要 Harmony。请勿与原版或其他 No Max Bills 版本同时启用。
 
